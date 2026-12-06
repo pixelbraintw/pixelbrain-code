@@ -23,6 +23,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP14 | [接到遠端工作面試要小心？幣安被偷 63 億美元的假面試手法｜像素腦 EP14](https://youtu.be/uATXzxqKXhs) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep14-binance-fake-interview/ep14_binance_fake_interview.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP15 | [輝達要把 GPU 送上太空！太空那麼冷，為什麼太空資料中心要散熱卻很難？｜像素腦 EP15](https://youtu.be/WVVcQ__VRfU) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep15sp-space-cooling/space_cooling.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP16 | [電腦裡面到底有什麼？CPU、RAM、SSD、GPU 一次看懂｜一台電腦完整拆解｜像素腦 EP16](https://youtu.be/QesbSHA2HO0) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep16-computer-tour/ep16_computer_tour.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP17 | [QLED 電視好在哪？OLED、Mini LED、QLED 到底差在哪｜像素腦 EP17](https://youtu.be/ESc2B9NhOhU) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep17-qled-miniled-oled/ep17_qled_miniled_oled.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
