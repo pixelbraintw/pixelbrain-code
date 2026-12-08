@@ -24,6 +24,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP15 | [輝達要把 GPU 送上太空！太空那麼冷，為什麼太空資料中心要散熱卻很難？｜像素腦 EP15](https://youtu.be/WVVcQ__VRfU) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep15sp-space-cooling/space_cooling.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP16 | [電腦裡面到底有什麼？CPU、RAM、SSD、GPU 一次看懂｜一台電腦完整拆解｜像素腦 EP16](https://youtu.be/QesbSHA2HO0) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep16-computer-tour/ep16_computer_tour.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP17 | [QLED 電視好在哪？OLED、Mini LED、QLED 到底差在哪｜像素腦 EP17](https://youtu.be/ESc2B9NhOhU) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep17-qled-miniled-oled/ep17_qled_miniled_oled.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP18 | [AI 找到加密的弱點了？你的密碼其實靠一道數學題｜後量子密碼是什麼｜像素腦 EP18](https://youtu.be/FA0Y91IiaU8) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep18-post-quantum/ep18_post_quantum.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
