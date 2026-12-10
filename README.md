@@ -25,6 +25,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP16 | [電腦裡面到底有什麼？CPU、RAM、SSD、GPU 一次看懂｜一台電腦完整拆解｜像素腦 EP16](https://youtu.be/QesbSHA2HO0) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep16-computer-tour/ep16_computer_tour.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP17 | [QLED 電視好在哪？OLED、Mini LED、QLED 到底差在哪｜像素腦 EP17](https://youtu.be/ESc2B9NhOhU) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep17-qled-miniled-oled/ep17_qled_miniled_oled.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP18 | [AI 找到加密的弱點了？你的密碼其實靠一道數學題｜後量子密碼是什麼｜像素腦 EP18](https://youtu.be/FA0Y91IiaU8) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep18-post-quantum/ep18_post_quantum.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP19 | [記憶體為什麼關機就忘光？RAM 其實每秒都在重寫自己｜一台電腦完整拆解｜像素腦 EP19](https://youtu.be/8NKSVY455jQ) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep19-ram-forget/ep19_ram_forget.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
