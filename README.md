@@ -28,6 +28,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP19 | [記憶體為什麼關機就忘光？RAM 其實每秒都在重寫自己｜一台電腦完整拆解｜像素腦 EP19](https://youtu.be/8NKSVY455jQ) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep19-ram-forget/ep19_ram_forget.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP20 | [SSD 為什麼會被寫壞？快滿的時候又為什麼變慢｜一台電腦完整拆解｜像素腦 EP20](https://youtu.be/jc0xfYIjO4o) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep20-ssd-wear/ep20_ssd_wear.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP21 | [買 CPU 還要看 GHz 嗎？為什麼卡在 5GHz，20 年漲不到兩倍｜像素腦 EP21](https://youtu.be/nPx0u-rk2Hc) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep21-cpu-clock/ep21_cpu_clock.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP22 | [GPT-6.3 怎麼猜出手機密碼？明明沒拍到螢幕！｜手指移動洩漏了什麼｜像素腦 EP22](https://youtu.be/prfwTZzbZc4) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep22-pin-from-hands/ep22_pin_from_hands.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
