@@ -29,7 +29,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP20 | [SSD 為什麼會被寫壞？快滿的時候又為什麼變慢｜一台電腦完整拆解｜像素腦 EP20](https://youtu.be/jc0xfYIjO4o) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep20-ssd-wear/ep20_ssd_wear.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP21 | [買 CPU 還要看 GHz 嗎？為什麼這 20 年 GHz 幾乎沒什麼變｜像素腦 EP21](https://youtu.be/nPx0u-rk2Hc) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep21-cpu-clock/ep21_cpu_clock.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP22 | [GPT-6.3 怎麼猜出手機密碼？明明沒拍到螢幕！｜手指移動洩漏了什麼｜像素腦 EP22](https://youtu.be/prfwTZzbZc4) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep22-pin-from-hands/ep22_pin_from_hands.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
-| EP23 | [石宇奇 vs AI 機器人！羽球機器人怎麼快速算出每一球的落點？｜像素腦 EP23](https://youtu.be/yaKOCpkIS9o) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep23-badminton-robot/ep23_badminton_robot.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP23 | [石宇奇 vs AI 機器人！羽球機器人怎麼快速算出每一球的落點？｜像素腦 EP23](https://youtu.be/IFRu6WhZ1Ns) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep23-badminton-robot/ep23_badminton_robot.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
