@@ -32,6 +32,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP23 | [石宇奇 vs AI 機器人！羽球機器人怎麼快速算出每一球的落點？｜像素腦 EP23](https://youtu.be/IFRu6WhZ1Ns) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep23-badminton-robot/ep23_badminton_robot.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP24 | [全世界只有一家做得出來！台積電為什麼一定要買它的 EUV 機器？｜像素腦 EP24](https://youtu.be/Gopm_-G0fmA) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep24-euv/ep24_euv.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP25 | [HBM 冷門了快十年，為什麼突然搶手到 2029 年都快要訂光？｜像素腦 EP25](https://youtu.be/t-1Bbx8Ymug) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep25-hbm/ep25_hbm.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP26 | [TPU 和 GPU 差在哪？Google 為什麼要自己做 AI 晶片｜像素腦 EP26](https://youtu.be/yQDLR4ss_ng) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep26-tpu-gpu/ep26_tpu_gpu.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
