@@ -34,7 +34,7 @@ YouTube 頻道 [像素腦 @pixelbraintw](https://www.youtube.com/@pixelbraintw) 
 | EP25 | [HBM 冷門了快十年，為什麼突然搶手到 2029 年都快要訂光？｜像素腦 EP25](https://youtu.be/t-1Bbx8Ymug) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep25-hbm/ep25_hbm.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP26 | [TPU 和 GPU 差在哪？Google 為什麼要自己做 AI 晶片｜像素腦 EP26](https://youtu.be/49b_lJ2p1nY) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep26-tpu-gpu/ep26_tpu_gpu.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 | EP27 | [電腦散熱要選空冷還是水冷？CPU 溫度為什麼到了 100°C 還不會燒壞｜一台電腦完整拆解｜像素腦 EP27](https://youtu.be/Au0O78WnYIo) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep27-cpu-cooling/ep27_cpu_cooling.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
-| EP28 | [手機夜景模式為什麼需要拿穩好幾秒？拍煙火的時候該不該開夜景模式｜夜景模式原理｜像素腦 EP28](https://youtu.be/ARAyMdaj1Ac) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep28-night-mode/ep28_night_mode.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
+| EP28 | [手機夜景模式為什麼需要拿穩好幾秒？拍煙火的時候該不該開夜景模式｜夜景模式原理｜像素腦 EP28](https://youtu.be/1VkdORsGivY) | <a href="https://colab.research.google.com/github/pixelbraintw/pixelbrain-code/blob/main/EP/ep28-night-mode/ep28_night_mode.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="在 Colab 開啟"></a> |
 
 ## 像素腦讀論文
 
